@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chief Algo | Fractional CFO for venture and PE-backed companies</title>
+<meta name="description" content="Bank-grade finance leadership for venture and PE-backed companies at the stage where they scale. Fractional and interim CFO, treasury, capital and diligence readiness.">
+<meta name="theme-color" content="#0B1622">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0B1622; --ink-2:#15263A; --paper:#F6F4EF; --white:#FFFFFF;
+    --text:#1C2633; --muted:#5B6776; --line:#DCD8CE; --accent:#1F9E7A; --accent-2:#C79A3B;
+    --radius:14px; --max:1140px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,sans-serif;color:var(--text);background:var(--paper);line-height:1.6;font-size:17px}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;color:var(--ink)}
+  em{font-style:italic;color:var(--accent)}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  section{padding:96px 0}
+  .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent);margin-bottom:14px}
+  .lead{font-size:20px;color:var(--muted);max-width:720px}
+  .btn{display:inline-block;padding:14px 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;transition:transform .15s, background .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#178566}
+  .btn-ghost{border:1px solid rgba(255,255,255,.35);color:#fff}
+
+  /* nav */
+  header{position:sticky;top:0;z-index:20;background:rgba(11,22,34,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{font-family:Fraunces,Georgia,serif;font-size:22px;color:#fff;text-decoration:none;font-weight:600}
+  .logo span{color:var(--accent)}
+  .navlinks{display:flex;gap:28px;align-items:center}
+  .navlinks a{color:rgba(255,255,255,.8);text-decoration:none;font-size:15px}
+  .navlinks a:hover{color:#fff}
+  .navlinks .btn{padding:10px 18px;font-size:14px;color:#fff}
+
+  /* hero */
+  .hero{background:var(--ink);color:#fff;padding:112px 0 0;overflow:hidden}
+  .hero h1{color:#fff;font-size:clamp(40px,6vw,68px);max-width:900px}
+  .hero h1 em{color:#5FD3B0}
+  .hero .lead{color:rgba(255,255,255,.72);margin:24px 0 36px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .stats{display:grid;grid-template-columns:repeat(5,1fr);margin-top:80px;border-top:1px solid rgba(255,255,255,.12)}
+  .stat{padding:28px 20px 36px;border-right:1px solid rgba(255,255,255,.12)}
+  .stat:last-child{border-right:0}
+  .stat b{display:block;font-family:Fraunces,Georgia,serif;font-size:34px;font-weight:600;color:#fff}
+  .stat span{font-size:14px;color:rgba(255,255,255,.6)}
+
+  /* audience */
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+  .card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:32px}
+  .card h3{font-size:24px;margin-bottom:10px}
+  .card p{color:var(--muted)}
+  .card ul{list-style:none;margin-top:18px}
+  .card li{padding:8px 0 8px 26px;position:relative;border-top:1px solid var(--line);font-size:15px}
+  .card li:before{content:"";position:absolute;left:4px;top:16px;width:8px;height:8px;border-radius:2px;background:var(--accent)}
+  .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-2);margin-bottom:10px}
+
+  /* comparison */
+  .compare{width:100%;border-collapse:collapse;margin-top:48px;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+  .compare th,.compare td{padding:18px 20px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:15px}
+  .compare th{background:var(--ink-2);color:#fff;font-weight:600;font-size:14px}
+  .compare td:first-child{font-weight:600;color:var(--ink);width:22%}
+  .compare tr.us td{background:#EAF6F1}
+  .compare tr.us td:first-child{color:var(--accent)}
+  .compare tr:last-child td{border-bottom:0}
+
+  /* pillars */
+  .pillar{counter-increment:p}
+  .pillars{counter-reset:p}
+  .pillar .num:before{content:"0" counter(p);font-family:Fraunces,Georgia,serif;font-size:15px;color:var(--accent-2);font-weight:600}
+  .grid-5{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:48px}
+  .pillar{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
+  .pillar h3{font-size:19px;margin:10px 0}
+  .pillar p{font-size:14.5px;color:var(--muted)}
+
+  /* engagements */
+  .dark{background:var(--ink);color:#fff}
+  .dark h2,.dark h3{color:#fff}
+  .dark .lead{color:rgba(255,255,255,.7)}
+  .eng{background:var(--ink-2);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:30px;display:flex;flex-direction:column}
+  .eng .meta{font-size:13px;color:#5FD3B0;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+  .eng h3{font-size:24px;margin:10px 0 12px}
+  .eng p{color:rgba(255,255,255,.72);font-size:15.5px}
+  .eng .for{margin-top:auto;padding-top:18px;font-size:14px;color:rgba(255,255,255,.55);border-top:1px solid rgba(255,255,255,.1)}
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
+
+  /* cadence */
+  .cadence{display:grid;grid-template-columns:repeat(4,1fr);margin-top:48px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+  .cadence div{padding:28px 24px;border-right:1px solid var(--line)}
+  .cadence div:last-child{border-right:0}
+  .cadence h3{font-size:14px;font-family:Inter,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin-bottom:10px}
+  .cadence p{font-size:15.5px}
+  .promise{margin-top:28px;padding:26px 30px;border-left:4px solid var(--accent-2);background:#fff;border-radius:0 var(--radius) var(--radius) 0;font-size:17px}
+
+  /* background */
+  .bio{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+  .bio p{margin-bottom:16px}
+  .timeline{list-style:none;border-left:2px solid var(--line);padding-left:24px}
+  .timeline li{position:relative;padding-bottom:22px}
+  .timeline li:before{content:"";position:absolute;left:-31px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--accent)}
+  .timeline b{display:block;color:var(--ink)}
+  .timeline span{font-size:14.5px;color:var(--muted)}
+  .creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+  .creds span{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+
+  /* faq */
+  details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:12px}
+  summary{cursor:pointer;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between}
+  summary:after{content:"+";color:var(--accent);font-size:22px;line-height:1}
+  details[open] summary:after{content:"\2013"}
+  details p{margin-top:12px;color:var(--muted)}
+
+  /* cta */
+  .final{background:var(--ink);color:#fff;text-align:center}
+  .final h2{color:#fff;font-size:clamp(32px,4.5vw,48px);max-width:760px;margin:0 auto 18px}
+  .final .lead{color:rgba(255,255,255,.7);margin:0 auto 34px}
+  footer{background:#07101A;color:rgba(255,255,255,.5);font-size:14px;padding:32px 0}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+  h2{font-size:clamp(32px,4vw,46px);max-width:820px;margin-bottom:16px}
+
+  @media (max-width:960px){
+    .navlinks a:not(.btn){display:none}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .stat{border-bottom:1px solid rgba(255,255,255,.12)}
+    .grid-2,.grid-3,.grid-4,.grid-5,.cadence,.bio{grid-template-columns:1fr}
+    .cadence div{border-right:0;border-bottom:1px solid var(--line)}
+    .compare{display:block;overflow-x:auto}
+    section{padding:72px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#top">Chief<span>Algo</span></a>
+      <div class="navlinks">
+        <a href="#why">Why Chief Algo</a>
+        <a href="#pillars">What I do</a>
+        <a href="#engage">Engagements</a>
+        <a href="#background">Background</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-primary" href="#contact">Book a call</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Fractional &amp; interim CFO &middot; Venture and PE-backed companies</p>
+    <h1>Bank-grade finance leadership for the stage where you <em>scale or stall</em>.</h1>
+    <p class="lead">I've run finance for $35B balance sheets and sat inside the bank that funded the innovation economy. Chief Algo brings that discipline to growth-stage companies: capital you can raise on better terms, controls that hold up in diligence, and numbers a board can act on.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#contact">Book a 30-minute intro</a>
+      <a class="btn btn-ghost" href="#engage">See how engagements work</a>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b>$350B</b><span>client funds supported at a leading innovation bank</span></div>
+      <div class="stat"><b>$15&ndash;35B</b><span>balance sheets led at a global systemically important bank</span></div>
+      <div class="stat"><b>$3.5B</b><span>divestiture co-led, from valuation to flow of funds</span></div>
+      <div class="stat"><b>$9M</b><span>annual funding cost removed through balance sheet work</span></div>
+      <div class="stat"><b>$1.5B</b><span>technology spend made transparent and accountable</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="who">
+  <div class="wrap">
+    <p class="eyebrow">Who this is for</p>
+    <h2>Built for companies that have outgrown a controller, and the investors behind them.</h2>
+    <div class="grid-2">
+      <div class="card">
+        <span class="tag">Founders &amp; CEOs</span>
+        <h3>Venture-backed, Series B to growth</h3>
+        <p>You have product-market fit and capital behind you. Now the finance function has to keep up with the plan, the board and the next raise.</p>
+        <ul>
+          <li>Runway and burn you can defend to the board, every month</li>
+          <li>A raise or venture debt process run by someone who has sat on the lender's side</li>
+          <li>Unit economics that show where growth actually makes money</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">PE &amp; VC sponsors</span>
+        <h3>Portfolio companies, $10M to $150M revenue</h3>
+        <p>You need finance to execute the value creation plan, not just report on it. Senior coverage now, without a six-month CFO search.</p>
+        <ul>
+          <li>First 100 days: cash visibility, KPIs and a clean close</li>
+          <li>Diligence-ready financials ahead of an add-on, refinancing or exit</li>
+          <li>Interim CFO cover, then help hiring the permanent one</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why" style="background:#EFECE4">
+  <div class="wrap">
+    <p class="eyebrow">Why Chief Algo</p>
+    <h2>Senior judgment, delivered personally, with ownership of the result.</h2>
+    <p class="lead">Every alternative leaves something on the table. Here is where Chief Algo sits.</p>
+    <table class="compare">
+      <thead><tr><th>Option</th><th>Strong at</th><th>Where it falls short for a growth company</th></tr></thead>
+      <tbody>
+        <tr><td>Big Four advisory</td><td>Deep playbooks for value creation, transformation and exit readiness</td><td>Partner sells, junior team delivers. Fees sized for much larger companies. You get a deck, not an operating cadence.</td></tr>
+        <tr><td>Generalist fractional CFO</td><td>Affordable, flexible, solid FP&amp;A</td><td>Often thin on treasury, debt, capital structure and the controls a buyer's diligence team will test.</td></tr>
+        <tr><td>Full-time CFO hire</td><td>Continuity and ownership</td><td>Months to hire, high fixed cost, and real risk of the wrong profile before the next stage.</td></tr>
+        <tr><td>Bank and platform programs</td><td>Benchmarks, education, introductions</td><td>Advice rather than execution, and tied to the products the platform sells.</td></tr>
+        <tr class="us"><td>Chief Algo</td><td>Institutional-grade treasury, capital and controls, from an operator</td><td>Independent and product-neutral. The executive does the work and is measured on agreed outcomes.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="pillars">
+  <div class="wrap">
+    <p class="eyebrow">What I do</p>
+    <h2>Five pillars of growth-stage value creation.</h2>
+    <p class="lead">The rigor of a bank treasury desk and a Big Four value creation program, made executable at your scale.</p>
+    <div class="grid-5 pillars">
+      <div class="pillar"><span class="num"></span><h3>Cash, treasury &amp; runway</h3><p>13-week cash forecast, investment policy, banking diversification, burn and runway scenarios.</p></div>
+      <div class="pillar"><span class="num"></span><h3>Capital &amp; funding</h3><p>Equity raise readiness, venture debt and credit facilities, investor model and data room.</p></div>
+      <div class="pillar"><span class="num"></span><h3>Performance &amp; unit economics</h3><p>Driver-based model, margin and pricing levers, unit economics by product and customer.</p></div>
+      <div class="pillar"><span class="num"></span><h3>Controls &amp; diligence readiness</h3><p>Fast close, revenue recognition, controls map, and financials ready for a quality-of-earnings review.</p></div>
+      <div class="pillar"><span class="num"></span><h3>Finance as a system</h3><p>Systems roadmap, automated reporting and KPIs, finance team design and hiring.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="engage" class="dark">
+  <div class="wrap">
+    <p class="eyebrow" style="color:#5FD3B0">Engagements</p>
+    <h2>Four ways in. Each with a fixed output.</h2>
+    <p class="lead">You always know what you are buying. Diagnostics and sprints are fixed fee after a scoping call; ongoing work is priced by days per month.</p>
+    <div class="grid-4">
+      <div class="eng"><span class="meta">3 weeks</span><h3>Scale Readiness Diagnostic</h3><p>A scored review of cash and treasury, FP&amp;A, close and controls, capital structure, unit economics, and team and systems. You leave with a ranked 90-day plan.</p><p class="for">For new sponsor ownership, a fresh raise, or a CEO who senses the numbers are off.</p></div>
+      <div class="eng"><span class="meta">8&ndash;12 weeks</span><h3>Value Sprint</h3><p>One defined build, shipped: a treasury and cash build, an equity or debt raise, exit or diligence readiness, or a board-grade KPI engine.</p><p class="for">For a specific event on the calendar.</p></div>
+      <div class="eng"><span class="meta">Ongoing</span><h3>Fractional CFO</h3><p>I own the finance agenda: board and investor reporting, forecasting, capital strategy, lender relationships and coaching your team.</p><p class="for">For Series B to growth stage, and PE portfolio companies.</p></div>
+      <div class="eng"><span class="meta">3&ndash;9 months</span><h3>Interim CFO</h3><p>A full seat through a transition, plus defining the role and helping you hire the permanent CFO.</p><p class="for">For a CFO departure, carve-out, or pre-exit gap.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="cadence">
+  <div class="wrap">
+    <p class="eyebrow">The operating cadence</p>
+    <h2>The <em>algorithm</em>: a finance rhythm that keeps running after I leave.</h2>
+    <div class="cadence">
+      <div><h3>Weekly</h3><p>Cash flash and a rolling 13-week forecast.</p></div>
+      <div><h3>Monthly</h3><p>Close in 10 business days or fewer, a KPI pack, and a variance review with the CEO.</p></div>
+      <div><h3>Quarterly</h3><p>Board and sponsor pack, reforecast, covenant and runway check.</p></div>
+      <div><h3>Annually</h3><p>Operating and capital plan, tied to the value creation plan.</p></div>
+    </div>
+    <p class="promise"><strong>Accountability, in writing.</strong> In week one we agree three measurable outcomes, such as close time, forecast accuracy or months of runway added. I report against them every month.</p>
+  </div>
+</section>
+
+<section id="background" style="background:#EFECE4">
+  <div class="wrap bio">
+    <div>
+      <p class="eyebrow">Background</p>
+      <h2>Jonas Acquah</h2>
+      <p class="lead" style="margin-bottom:22px">CFO and banking executive with about two decades across finance, treasury, capital, risk and transformation.</p>
+      <p>I've led finance from both sides of the table. At JPMorgan I ran CFO and controller roles across trading businesses with $15B to $35B balance sheets, and co-led a $3.5B divestiture. At Silicon Valley Bank, later First Citizens, I led business management for a client liquidity business supporting about $350B in client funds, with a front-row view of how venture-backed companies raise, spend and manage cash.</p>
+      <p>Since then I've built rather than advised: as co-founder and CFO of an AI-enabled performance intelligence company, I run the same finance agenda my clients face. Chief Algo is that combination, institutional discipline and operator speed, available to growth-stage companies.</p>
+      <div class="creds"><span>FCCA</span><span>MBA, Finance</span><span>MCSI</span><span>Former KPMG audit</span><span>CFO Leadership Council advisory board</span></div>
+    </div>
+    <ul class="timeline">
+      <li><b>Co-founder, CFO &amp; MD</b><span>AI-enabled performance intelligence company &middot; 2024&ndash;present</span></li>
+      <li><b>Strategic Advisor</b><span>Commercial bank transformation &amp; analytics &middot; 2024&ndash;present</span></li>
+      <li><b>Director, Head of Business Management</b><span>Silicon Valley Bank / First Citizens &middot; 2022&ndash;2024</span></li>
+      <li><b>SVP, Head of Finance Strategy &amp; Transformation</b><span>Chubb &middot; 2020&ndash;2022</span></li>
+      <li><b>SVP, CFO &amp; Controller roles</b><span>JPMorgan Chase &middot; 2010&ndash;2020</span></li>
+      <li><b>Audit Associate</b><span>KPMG &middot; 2006&ndash;2008</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap" style="max-width:860px">
+    <p class="eyebrow">FAQ</p>
+    <h2>Questions founders and sponsors ask.</h2>
+    <details><summary>What does it cost?</summary><p>Diagnostics and sprints are fixed fee, agreed after a scoping call. Fractional work is priced by days per month. All of it costs a fraction of a full-time CFO or a Big Four engagement.</p></details>
+    <details><summary>How fast can you start?</summary><p>Usually within two weeks of a signed engagement. The diagnostic produces findings in three.</p></details>
+    <details><summary>Do you replace my finance team or controller?</summary><p>No. I lead and upgrade the team you have, and tell you plainly if a role needs to change.</p></details>
+    <details><summary>We're PE-backed. Will you work with our operating partners?</summary><p>Yes. Engagements are built around your value creation plan and the reporting your sponsor expects.</p></details>
+    <details><summary>Can you help us hire a full-time CFO?</summary><p>Yes. Defining the role, running the search criteria and handing over to the permanent CFO is part of the interim engagement.</p></details>
+    <details><summary>Do you work on-site?</summary><p>Mostly remote, with on-site time for board meetings, planning sessions and key milestones.</p></details>
+  </div>
+</section>
+
+<section id="contact" class="final">
+  <div class="wrap">
+    <h2>Find out where your finance function stands in 30 minutes.</h2>
+    <p class="lead">Tell me about your stage, your next capital event and what keeps you up at night. You'll leave with at least one thing to fix this quarter.</p>
+    <!-- TODO: replace with booking link and contact email -->
+    <a class="btn btn-primary" href="mailto:hello@example.com">Book an intro call</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Chief Algo. Fractional CFO services.</span>
+    <span>Remote across the US &middot; Wilmington, Delaware</span>
+  </div>
+</footer>
+
+</body>
+</html>
