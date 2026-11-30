@@ -94,11 +94,15 @@
   .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
 
   /* cadence */
-  .cadence{display:grid;grid-template-columns:repeat(4,1fr);margin-top:48px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+  .cadence{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:48px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
   .cadence div{padding:28px 24px;border-right:1px solid var(--line)}
   .cadence div:last-child{border-right:0}
   .cadence h3{font-size:14px;font-family:"IBM Plex Mono",Menlo,monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin-bottom:10px}
   .cadence p{font-size:15.5px}
+  .cadence ul{list-style:none}
+  .cadence li{font-size:14.5px;padding:8px 0;border-top:1px solid var(--line);line-height:1.45}
+  .cadence li:first-child{border-top:0;padding-top:0}
+  .cadence-note{margin-top:18px;color:var(--muted);font-size:15px;max-width:820px}
   .promise{margin-top:28px;padding:26px 30px;border-left:4px solid var(--accent-2);background:#fff;border-radius:0 var(--radius) var(--radius) 0;font-size:17px}
 
   /* background */
@@ -172,8 +176,8 @@
 <section class="hero">
   <div class="wrap">
     <p class="eyebrow">Finance as a service &middot; Fractional &amp; interim CFO</p>
-    <h1>Most CFOs report the numbers. I build the system that <em>moves them</em>.</h1>
-    <p class="lead">Chief Algo installs and runs a finance and performance system for growing companies, founder-owned or investor-backed. Your strategy tied to clear metrics, every metric tied to an owner, and the cash and capital to fund it. Built on two decades at JPMorgan, Silicon Valley Bank and Chubb.</p>
+    <h1>Bank-grade finance, <em>built and run</em> for growing companies.</h1>
+    <p class="lead">Chief Algo brings the discipline of JPMorgan and Silicon Valley Bank to companies from $1M in revenue, founder-owned or investor-backed. I build your finance and performance system, cash, controls, metrics with owners, and funding, and then run it with you as a service.</p>
     <div class="cta-row">
       <a class="btn btn-primary" href="#contact">Book a 30-minute intro</a>
       <a class="btn btn-ghost" href="#engage">See how it works</a>
@@ -197,7 +201,7 @@
     <div class="grid-3">
       <div class="card">
         <span class="tag">Founder-owned</span>
-        <h3>Scaling past $5M in revenue</h3>
+        <h3>Scaling past $1M in revenue</h3>
         <p>You built it without outside money. Decisions are getting bigger, cash is tighter than the P&amp;L suggests, and you need numbers you can run the business on.</p>
       </div>
       <div class="card">
@@ -262,13 +266,16 @@
       <div class="step"><b>A</b><h3>Actively listen</h3><p>I learn your business, culture, systems and goals before recommending anything.</p><p class="measure">Week 1: interviews, data review, three agreed outcomes.</p></div>
       <div class="step"><b>L</b><h3>Lead design</h3><p>I adapt proven bank and Big Four techniques to fit your size and stage.</p><p class="measure">Weeks 2&ndash;3: target design, ranked plan, resourcing.</p></div>
       <div class="step"><b>G</b><h3>Generate results</h3><p>We implement together, with training and clear communication so the change sticks.</p><p class="measure">Weeks 4&ndash;12: the build, with early wins reported.</p></div>
-      <div class="step"><b>O</b><h3>Observe &amp; optimize</h3><p>I track the impact and keep tuning the system as the business grows.</p><p class="measure">Ongoing: the operating cadence below.</p></div>
+      <div class="step"><b>O</b><h3>Observe &amp; optimize</h3><p>I track the impact and keep tuning the system as the business grows.</p><p class="measure">Ongoing: the operating rhythm below.</p></div>
     </div>
+    <h3 style="font-size:26px;margin:8px 0 6px">The operating rhythm</h3>
+    <p class="cadence-note">The few things that keep a growing company healthy, from the daily essentials to the annual plan. Every item has a named owner on your team.</p>
     <div class="cadence">
-      <div><h3>Weekly</h3><p>Cash flash and a rolling 13-week forecast.</p></div>
-      <div><h3>Monthly</h3><p>Close in 10 business days or fewer, a KPI pack, and a variance review with the CEO.</p></div>
-      <div><h3>Quarterly</h3><p>Board or owner pack, reforecast, covenant and runway check.</p></div>
-      <div><h3>Annually</h3><p>Operating and capital plan, tied to strategy.</p></div>
+      <div><h3>Daily</h3><ul><li>Cash position across every account</li><li>Payment approvals with dual control</li><li>Sales, bookings or orders against plan</li></ul></div>
+      <div><h3>Weekly</h3><ul><li>Collections push on overdue receivables</li><li>Payment run: what to pay, what to hold</li><li>Rolling cash forecast, updated from actuals</li><li>Five-number leadership scorecard</li></ul></div>
+      <div><h3>Monthly</h3><ul><li>Close in 10 business days or fewer</li><li>Results vs plan, explained by each owner</li><li>Gross margin by product and customer</li><li>Tax filings and lender covenant reporting</li></ul></div>
+      <div><h3>Quarterly</h3><ul><li>Reforecast and runway scenarios</li><li>Owner, board or lender pack</li><li>Pricing, cost and vendor review</li><li>Progress on the strategic priorities</li></ul></div>
+      <div><h3>Annually</h3><ul><li>Operating plan with named owners</li><li>Capital plan, bank and credit renewal</li><li>Incentives tied to the plan's metrics</li><li>Audit or review, tax, insurance</li></ul></div>
     </div>
     <div class="principles">
       <span>Align priorities to strategy</span><span>Shared accountability</span><span>Balance hard numbers with behaviors</span><span>Transparency</span><span>Reward results</span>
@@ -279,13 +286,13 @@
 <section id="why" style="background:#EFECE4">
   <div class="wrap">
     <p class="eyebrow">Why Chief Algo</p>
-    <h2>Others report the numbers. <em>I run the system.</em></h2>
+    <h2>Big-institution depth, <em>at your scale</em>.</h2>
     <p class="lead">Every alternative leaves something on the table. Here is where Chief Algo sits.</p>
     <table class="compare">
       <thead><tr><th>Option</th><th>Strong at</th><th>Where it falls short for a growing company</th></tr></thead>
       <tbody>
         <tr><td>Outsourced accounting</td><td>Bookkeeping, tax, compliance</td><td>Looks backward. Nobody owns the forecast, the bank relationship or the decisions in front of you.</td></tr>
-        <tr><td>Generalist fractional CFO</td><td>Affordable, flexible, solid FP&amp;A</td><td>Often a part-time reporter. Thin on treasury, debt and the controls a lender or buyer will test.</td></tr>
+        <tr><td>Generalist fractional CFO</td><td>Affordable, flexible, solid FP&amp;A</td><td>Often strongest at budgets and reporting. Thinner on treasury, debt and the controls a lender or buyer will test.</td></tr>
         <tr><td>Big Four advisory</td><td>Deep playbooks for performance, transformation and transactions</td><td>Partner sells, junior team delivers, fees sized for much larger companies. You get a deck, not a running system.</td></tr>
         <tr><td>Full-time CFO hire</td><td>Continuity and ownership</td><td>Months to hire, high fixed cost, and real risk of the wrong profile for your stage.</td></tr>
         <tr class="us"><td>Chief Algo</td><td>A performance system, installed and run, with bank-grade treasury, capital and controls</td><td>Independent. The executive does the work and is measured on agreed outcomes.</td></tr>
