@@ -161,7 +161,8 @@
   .chief p{font-size:15px;margin-top:8px}
   .chief p b{color:var(--ink);font-weight:600}
   .chief .qline{margin:6px 0 10px;font-size:18px}
-  @media (max-width:960px){.chiefs{grid-template-columns:1fr}}
+  .chiefs.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+  @media (max-width:960px){.chiefs,.chiefs.two{grid-template-columns:1fr}}
   .chief ul{list-style:none;margin:4px 0 12px}
   .chief li{font-size:14.5px;padding:6px 0 6px 20px;position:relative;border-top:1px solid var(--line)}
   .chief li:before{content:"";position:absolute;left:2px;top:13px;width:7px;height:7px;border-radius:2px;background:var(--accent)}
@@ -250,7 +251,7 @@
     <p class="eyebrow">Built for Africa</p>
     <h2>Global, bank-grade finance for companies <em>building in Africa</em>.</h2>
     <p class="lead">Whether you run the business from the US or on the ground, building in Africa brings finance problems most CFOs have never had to solve. I've worked on both sides: I started my career in Accra and spent two decades in US and global banking.</p>
-    <div class="chiefs">
+    <div class="chiefs two">
       <div class="chief"><span class="tag">Currency &amp; FX</span><p class="qline">&ldquo;Our revenue is in cedis and naira. Our costs and investors are in dollars.&rdquo;</p><p class="small-h">Your data</p><ul><li>Cash by currency, every day</li><li>FX exposure and its effect on margin</li></ul><p class="decide"><b>So you can:</b> Price, hold cash and pay suppliers to protect your margin.</p></div>
       <div class="chief"><span class="tag">Cross-border banking</span><p class="qline">&ldquo;Moving money in and out takes weeks and costs too much.&rdquo;</p><p class="small-h">Your data</p><ul><li>Banking structure across countries</li><li>Cash movement and repatriation plan</li></ul><p class="decide"><b>So you can:</b> Get cash where it's needed, at lower cost and risk.</p></div>
       <div class="chief"><span class="tag">Multi-country entities</span><p class="qline">&ldquo;We have entities in three countries and no single view.&rdquo;</p><p class="small-h">Your data</p><ul><li>Consolidated reporting across entities</li><li>Intercompany balances and transfers</li></ul><p class="decide"><b>So you can:</b> See the whole business and each country, side by side.</p></div>
