@@ -209,6 +209,16 @@
   .compare tr.us td:first-child{color:#383838;box-shadow:inset 4px 0 0 #9CED8C}
   .btn-primary:hover{background:#9CED8C;box-shadow:0 6px 18px rgba(0,0,0,.25)}
   .btn-primary,.navlinks .btn-primary,.btn-primary:hover{color:#383838}
+  .founder{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+  .f-col{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .f-col .qline{font-size:20px;margin:14px 0}
+  .f-list{list-style:none;margin-top:10px}
+  .f-list li{padding:10px 0 10px 22px;position:relative;border-top:1px solid var(--line);font-size:15.5px}
+  .f-list li:first-child{border-top:0}
+  .f-list li:before{content:"";position:absolute;left:2px;top:18px;width:8px;height:8px;border-radius:2px;background:#00CECE}
+  .placeholder{border-style:dashed;background:transparent}
+  .aaa .price{display:block;color:#9CED8C;font-weight:700;font-size:15px;margin:2px 0 4px}
+  @media (max-width:960px){.founder{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -233,10 +243,10 @@
 
 <section class="hero">
   <div class="wrap">
-    <p class="eyebrow">Finance as a service &middot; For companies building in Africa and the US</p>
-    <h1>The numbers every leader needs to <em>run the business</em>.</h1>
-    <p class="lead" style="color:#fff;font-size:22px;margin-bottom:10px">Decision-ready reporting and data for founders and executives, built with your team and led to a bank-grade standard.</p>
-    <p class="lead" style="margin-top:0">Not sure you're profitable? Cash always tight? Can't get a straight answer on what's working? Chief Algo gives every chief the data to decide, and leads your finance function behind it. Built for founders building in Africa, from the US or on the ground, and for US growth companies from $1M in revenue.</p>
+    <p class="eyebrow">Finance as a service for companies building in Africa</p>
+    <h1>The numbers you need to <em>run the business</em>.</h1>
+    <p class="lead" style="color:#fff;font-size:22px;margin-bottom:10px">Cash always tight? Not sure you're profitable? The bank or investor wants reports you don't have? Chief Algo gives founders the data to decide, built with your team to a bank-grade standard.</p>
+    <p class="lead" style="margin-top:0;font-size:16px">Also working with US growth companies from $1M in revenue.</p>
     <div class="cta-row">
       <a class="btn btn-primary" href="#contact">Book a 30-minute intro</a>
       <a class="btn btn-ghost" href="#chiefs">See what you get</a>
@@ -255,17 +265,26 @@
 
 <section id="chiefs">
   <div class="wrap">
-    <p class="eyebrow">What each chief gets</p>
-    <h2>Your problem, <em>your data</em>, your decision.</h2>
-    <p class="lead">&ldquo;Algo&rdquo; is simply the data your leaders use to run the business. Find your seat below. In a young company the founder sits in most of them, so it starts with you.</p>
-    <div class="chiefs">
-      <div class="chief"><span class="tag">Founder / CEO</span><p class="qline">&ldquo;I'm flying blind between month-ends.&rdquo;</p><p class="small-h">Your data</p><ul><li>Daily cash and runway</li><li>A five-number scorecard</li><li>Results against plan</li></ul><p class="decide"><b>So you can:</b> Fund what works and stop what doesn't, before cash forces the choice.</p></div>
-      <div class="chief"><span class="tag">CFO / Finance lead</span><p class="qline">&ldquo;I can't trust the numbers, and the bank wants them.&rdquo;</p><p class="small-h">Your data</p><ul><li>A monthly close you can rely on</li><li>A rolling cash forecast</li><li>Lender- and investor-ready reports</li></ul><p class="decide"><b>So you can:</b> Raise money on better terms and pass any diligence.</p></div>
-      <div class="chief"><span class="tag">Sales / Revenue</span><p class="qline">&ldquo;We're winning deals, but are they profitable?&rdquo;</p><p class="small-h">Your data</p><ul><li>Margin by customer</li><li>Pipeline and bookings against plan</li><li>Collections and overdue accounts</li></ul><p class="decide"><b>So you can:</b> Price for profit and chase the right customers.</p></div>
-      <div class="chief"><span class="tag">Technology / CIO, CTO</span><p class="qline">&ldquo;Is our tech spend paying off?&rdquo;</p><p class="small-h">Your data</p><ul><li>Cost by tool, vendor and team</li><li>Spend against the value delivered</li></ul><p class="decide"><b>So you can:</b> Keep, cut or expand each investment with confidence.</p></div>
-      <div class="chief"><span class="tag">Product / CPO</span><p class="qline">&ldquo;Which products actually make money?&rdquo;</p><p class="small-h">Your data</p><ul><li>Unit economics by product</li><li>Contribution margin by line</li></ul><p class="decide"><b>So you can:</b> Put the next dollar where the return is highest.</p></div>
-      <div class="chief"><span class="tag">Operations &amp; People</span><p class="qline">&ldquo;Can we afford to hire?&rdquo;</p><p class="small-h">Your data</p><ul><li>Headcount cost against plan</li><li>Capacity and productivity</li></ul><p class="decide"><b>So you can:</b> Hire at the right time, not too early or too late.</p></div>
+    <p class="eyebrow">What you get as founder &amp; CEO</p>
+    <h2>Your problems, <em>your data</em>, your decisions.</h2>
+    <p class="lead">&ldquo;Algo&rdquo; is simply the data a chief uses to run the business. At your stage, the chief is you.</p>
+    <div class="founder">
+      <div class="f-col">
+        <p class="small-h">What you're dealing with</p>
+        <p class="qline">&ldquo;I'm flying blind between month-ends.&rdquo;</p>
+        <p class="qline">&ldquo;I don't know if we're actually profitable.&rdquo;</p>
+        <p class="qline">&ldquo;The bank wants numbers we don't have.&rdquo;</p>
+      </div>
+      <div class="f-col">
+        <p class="small-h">What you get</p>
+        <ul class="f-list"><li>Daily cash and runway, across every account and currency</li><li>A one-page scorecard: the five numbers that matter</li><li>Profit by product and customer, every month</li><li>Results against plan, explained in plain language</li><li>Lender- and investor-ready reports, when you need them</li></ul>
+      </div>
+      <div class="f-col">
+        <p class="small-h">So you can</p>
+        <ul class="f-list"><li>Fund what works and stop what doesn't, before cash forces the choice</li><li>Price for profit and chase the right customers</li><li>Raise money on better terms</li></ul>
+      </div>
     </div>
+    <p class="cadence-note" style="margin-top:22px">As your team grows, the same data gives your finance, sales, product and operations leads the numbers for their seat.</p>
   </div>
 </section>
 
@@ -298,7 +317,18 @@
   </div>
 </section>
 
-<section id="when" style="background:#F4F4F4">
+<section id="stories" style="background:#F4F4F4">
+  <div class="wrap">
+    <p class="eyebrow">Client stories</p>
+    <h2>Founders like you, <em>in their own words</em>.</h2>
+    <div class="grid-2">
+      <div class="card placeholder"><span class="tag">Client story to come</span><p>A short before-and-after from a founder-led company: the problem, what changed, and the result in numbers.</p></div>
+      <div class="card placeholder"><span class="tag">Client story to come</span><p>A second story, ideally a company building in Africa raising from a bank, DFI or impact investor.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="when">
   <div class="wrap">
     <p class="eyebrow">When leaders call us</p>
     <h2>Four moments when the right data <em>changes the outcome</em>.</h2>
@@ -322,9 +352,9 @@
       <div class="eng"><span class="meta">The decisions</span><h3>CFO leadership</h3><p>Planning, pricing, banking and funding, board and investor reporting.</p></div>
     </div>
     <div class="aaa">
-      <div><b>Advisory</b><span>3 weeks, fixed fee. Where your data and finance stand, and a ranked 90-day plan.</span></div>
-      <div><b>Activation</b><span>8&ndash;12 weeks, fixed fee. We build the reporting and, with your team, strengthen the books underneath.</span></div>
-      <div><b>Assistance</b><span>Monthly. I lead it with your team, as fractional or interim CFO.</span></div>
+      <div><b>Advisory</b><span class="price">From $[TBD]</span><span>3 weeks, fixed fee. Where your data and finance stand, and a ranked 90-day plan.</span></div>
+      <div><b>Activation</b><span class="price">From $[TBD]</span><span>8&ndash;12 weeks, fixed fee. We build the reporting and, with your team, strengthen the books underneath.</span></div>
+      <div><b>Assistance</b><span class="price">From $[TBD] a month</span><span>Monthly. I lead it with your team, as fractional or interim CFO.</span></div>
     </div>
   </div>
 </section>
@@ -389,7 +419,7 @@
     <details><summary>Do you only work with companies in Africa?</summary><p>No. Africa is our focus, especially US founders building there, but we work with US growth companies too.</p></details>
     <details><summary>Do we need to be PE or VC-backed?</summary><p>No. Founder-owned companies are a core focus.</p></details>
     <details><summary>Do you replace our accounting team?</summary><p>No. We lead and work with your team on the close, reporting and controls, and help it grow as the company does.</p></details>
-    <details><summary>What does it cost?</summary><p>Advisory and Activation are a fixed fee after a scoping call. Ongoing service is a monthly fee. All of it costs a fraction of a full-time CFO.</p></details>
+    <details><summary>What does it cost?</summary><p>Advisory starts from $[TBD] and ongoing service from $[TBD] a month, with a fixed quote after a short scoping call. All of it costs a fraction of a full-time CFO.</p></details>
     <details><summary>How fast will we see something useful?</summary><p>Usually within the first month: a clear view of cash and a short scorecard for the CEO.</p></details>
   </div>
 </section>
