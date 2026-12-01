@@ -13,8 +13,8 @@
 <style>
   :root{
     --ink:#383838; --ink-2:#2E2E2E; --paper:#FFFFFF; --white:#FFFFFF;
-    --text:#2B2B2B; --muted:#666666; --line:#E3E3E3; --accent:#008C8C; --accent-2:#008C8C;
-    --green:#89D07B; --teal:#00CECE; --grey:#999999; --soft:#F4F4F4;
+    --text:#2B2B2B; --muted:#666666; --line:#E3E3E3; --accent:#00CECE; --accent-2:#00CECE;
+    --green:#9CED8C; --teal:#00CECE; --grey:#999999; --soft:#F4F4F4;
     --radius:14px; --max:1140px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -30,7 +30,7 @@
   .btn{display:inline-block;padding:14px 24px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px;transition:transform .15s, background .15s}
   .btn:hover{transform:translateY(-1px)}
   .btn-primary{background:var(--green);color:#383838}
-  .btn-primary:hover{background:#7DBE70}
+  .btn-primary:hover{background:#9CED8C}
   .btn-ghost{border:1px solid rgba(255,255,255,.35);color:#fff}
 
   /* nav */
@@ -46,7 +46,7 @@
   /* hero */
   .hero{background:var(--ink);color:#fff;padding:112px 0 0;overflow:hidden}
   .hero h1{color:#fff;font-size:clamp(40px,6vw,68px);max-width:900px}
-  .hero h1 em{color:#89D07B}
+  .hero h1 em{color:#9CED8C}
   .dark em,.final em{color:var(--green)}
   .hero .eyebrow{color:var(--teal)}
   .hero .lead{color:rgba(255,255,255,.72);margin:24px 0 36px}
@@ -73,7 +73,7 @@
   .compare th,.compare td{padding:18px 20px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);font-size:15px}
   .compare th{background:var(--ink-2);color:#fff;font-weight:600;font-size:14px}
   .compare td:first-child{font-weight:600;color:var(--ink);width:22%}
-  .compare tr.us td{background:#EFFCEB}
+  .compare tr.us td{background:#FFFFFF}
   .compare tr.us td:first-child{color:var(--accent)}
   .compare tr:last-child td{border-bottom:0}
 
@@ -91,7 +91,7 @@
   .dark h2,.dark h3{color:#fff}
   .dark .lead{color:rgba(255,255,255,.7)}
   .eng{background:var(--ink-2);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:30px;display:flex;flex-direction:column}
-  .eng .meta{font-family:Lato,Arial,sans-serif;font-size:12px;color:#89D07B;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+  .eng .meta{font-family:Lato,Arial,sans-serif;font-size:12px;color:#9CED8C;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
   .eng h3{font-size:24px;margin:10px 0 12px}
   .eng p{color:rgba(255,255,255,.72);font-size:15.5px}
   .eng .for{margin-top:auto;padding-top:18px;font-size:14px;color:rgba(255,255,255,.55);border-top:1px solid rgba(255,255,255,.1)}
@@ -138,7 +138,7 @@
   .grid-4 .pillar .tag{margin-bottom:4px}
   .algo{margin-bottom:28px}
   .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px}
-  .step b{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:12px;background:var(--ink);color:#89D07B;font-family:Newsreader,Georgia,serif;font-size:32px;font-weight:400}
+  .step b{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:12px;background:var(--ink);color:#9CED8C;font-family:Newsreader,Georgia,serif;font-size:32px;font-weight:400}
   .step h3{font-size:21px;margin:14px 0 8px}
   .step p{font-size:15px;color:var(--muted)}
   .step .measure{color:var(--ink)}
@@ -152,7 +152,7 @@
   .layer{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px}
   .layer.top{background:var(--ink);border-color:var(--ink)}
   .layer.top h3,.layer.top li{color:#fff}
-  .layer.top .tag{color:#89D07B}
+  .layer.top .tag{color:#9CED8C}
   .layer h3{font-size:23px;margin-bottom:12px}
   .layer ul{list-style:none}
   .layer li{padding:9px 0 9px 24px;position:relative;border-top:1px solid var(--line);font-size:15px}
@@ -173,7 +173,7 @@
   .small-h{font-family:Lato,Arial,sans-serif;font-size:11.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
   .chief .decide{padding-top:10px;border-top:1px solid var(--line);font-size:15px}
   .aaa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
-  .aaa div{border-top:2px solid #89D07B;padding-top:14px}
+  .aaa div{border-top:2px solid #9CED8C;padding-top:14px}
   .aaa b{display:block;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:22px;color:#fff}
   .aaa span{font-size:15px;color:rgba(255,255,255,.7)}
   #when .card{padding:24px}
@@ -199,6 +199,15 @@
     .compare{display:block;overflow-x:auto}
     section{padding:72px 0}
   }
+  /* exact brand colors: green #9CED8C, teal #00CECE, charcoal #383838 */
+  em{color:#00CECE;font-weight:400}
+  .hero h1 em,.dark em,.final em{color:#9CED8C}
+  .eyebrow,.tag,.small-h,.cadence h3{color:#383838}
+  .eyebrow:before,.tag:before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:#00CECE;margin-right:8px;vertical-align:1px}
+  .hero .eyebrow,.dark .eyebrow,.dark .tag,.layer.top .tag{color:#00CECE}
+  .qline,#pains .pain q{color:#383838;border-left:3px solid #00CECE;padding-left:12px}
+  .compare tr.us td:first-child{color:#383838;box-shadow:inset 4px 0 0 #9CED8C}
+  .btn-primary:hover{background:#9CED8C;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 </style>
 </head>
 <body>
@@ -303,7 +312,7 @@
 
 <section id="service" class="dark">
   <div class="wrap">
-    <p class="eyebrow" style="color:#89D07B">How it works</p>
+    <p class="eyebrow" style="color:#00CECE">How it works</p>
     <h2>Delivered as a service, <em>alongside your team</em>.</h2>
     <p class="lead">Good data needs good books underneath. Chief Algo leads and works with your accounting team on the close, reporting and controls, so the numbers your chiefs see are complete, current and right. You get senior finance leadership without a full-time CFO.</p>
     <div class="grid-3">
