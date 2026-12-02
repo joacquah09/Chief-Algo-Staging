@@ -219,6 +219,16 @@
   .placeholder{border-style:dashed;background:transparent}
   .aaa .price{display:block;color:#9CED8C;font-weight:700;font-size:15px;margin:2px 0 4px}
   @media (max-width:960px){.founder{grid-template-columns:1fr}}
+  .path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px;position:relative}
+  .stage{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px;position:relative}
+  .stage-n{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#383838;color:#9CED8C;font-weight:700;font-size:15px;margin-bottom:14px}
+  .stage:not(:last-child):after{content:"";position:absolute;top:40px;right:-17px;width:18px;height:2px;background:#00CECE}
+  .stage h3{font-size:22px;margin:4px 0 6px}
+  .stage .qline{font-size:17px;margin:10px 0 12px}
+  .stage .f-list li{font-size:14.5px}
+  .stage .decide{padding-top:10px;border-top:1px solid var(--line);font-size:14.5px;margin-top:6px}
+  @media (max-width:1100px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}.stage:after{display:none}}
+  @media (max-width:640px){.path{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -266,25 +276,15 @@
 <section id="chiefs">
   <div class="wrap">
     <p class="eyebrow">What you get as founder &amp; CEO</p>
-    <h2>Your problems, <em>your data</em>, your decisions.</h2>
-    <p class="lead">&ldquo;Algo&rdquo; is simply the data a chief uses to run the business. At your stage, the chief is you.</p>
-    <div class="founder">
-      <div class="f-col">
-        <p class="small-h">What you're dealing with</p>
-        <p class="qline">&ldquo;I'm flying blind between month-ends.&rdquo;</p>
-        <p class="qline">&ldquo;I don't know if we're actually profitable.&rdquo;</p>
-        <p class="qline">&ldquo;The bank wants numbers we don't have.&rdquo;</p>
-      </div>
-      <div class="f-col">
-        <p class="small-h">What you get</p>
-        <ul class="f-list"><li>Daily cash and runway, across every account and currency</li><li>A one-page scorecard: the five numbers that matter</li><li>Profit by product and customer, every month</li><li>Results against plan, explained in plain language</li><li>Lender- and investor-ready reports, when you need them</li></ul>
-      </div>
-      <div class="f-col">
-        <p class="small-h">So you can</p>
-        <ul class="f-list"><li>Fund what works and stop what doesn't, before cash forces the choice</li><li>Price for profit and chase the right customers</li><li>Raise money on better terms</li></ul>
-      </div>
+    <h2>From the foundation you need today <em>to the company you're building</em>.</h2>
+    <p class="lead">&ldquo;Algo&rdquo; is simply the data a chief uses to run the business. At your stage, the chief is you. We start with the basics every company needs, then build toward where you want to go, doing the work with your team rather than handing you reports.</p>
+    <div class="path">
+      <div class="stage"><span class="stage-n">1</span><span class="tag">Foundation</span><h3>Get the basics right</h3><p class="qline">&ldquo;The books are behind and I'm flying blind.&rdquo;</p><p class="small-h">What we do with your team</p><ul class="f-list"><li>Lead your team to clean books and a monthly close in 10 business days</li><li>Put in payment approvals and the core controls</li><li>Daily cash across every account and currency, plus a one-page scorecard</li></ul><p class="decide"><b>You're ready to:</b> make decisions on numbers you trust.</p></div>
+      <div class="stage"><span class="stage-n">2</span><span class="tag">Plan ahead</span><h3>See what's coming</h3><p class="qline">&ldquo;I never know how much cash we'll have next month.&rdquo;</p><p class="small-h">What we do with your team</p><ul class="f-list"><li>A 13-week cash plan and a rolling forecast</li><li>An annual budget with best, base and worst cases</li><li>Pricing and margin by product and customer</li></ul><p class="decide"><b>You're ready to:</b> grow without running out of cash.</p></div>
+      <div class="stage"><span class="stage-n">3</span><span class="tag">Raise &amp; negotiate</span><h3>Fund the growth</h3><p class="qline">&ldquo;The bank wants numbers we don't have.&rdquo;</p><p class="small-h">What we do with your team</p><ul class="f-list"><li>Lead the raise: the model, the data room, and investor, DFI and lender conversations</li><li>Negotiate credit lines and loans, drawing on years inside JPMorgan and Silicon Valley Bank</li><li>Prepare board meetings, audits and due diligence</li></ul><p class="decide"><b>You're ready to:</b> raise capital on better terms.</p></div>
+      <div class="stage"><span class="stage-n">4</span><span class="tag">Scale</span><h3>Build for what's next</h3><p class="qline">&ldquo;We're growing faster than our finance team.&rdquo;</p><p class="small-h">What we do with your team</p><ul class="f-list"><li>Design, hire and coach your finance team</li><li>Choose and implement the right systems and automation</li><li>Get ready for an acquisition, a sale or an exit, drawing on a $3.5B divestiture</li></ul><p class="decide"><b>You're ready to:</b> become a company buyers and investors trust.</p></div>
     </div>
-    <p class="cadence-note" style="margin-top:22px">As your team grows, the same data gives your finance, sales, product and operations leads the numbers for their seat.</p>
+    <p class="cadence-note" style="margin-top:22px">Start where you are. Most founders begin with the foundation and add the rest as they grow. As your team grows, the same data gives your finance, sales, product and operations leads the numbers for their seat.</p>
   </div>
 </section>
 
@@ -384,7 +384,7 @@
         <tr><td>Generalist fractional CFO</td><td>Budgets and reporting, part-time</td><td>Often thinner on banking, funding and the controls a lender or buyer will test.</td></tr>
         <tr><td>Big Four advisory</td><td>Deep playbooks</td><td>Fees sized for much larger companies. You get a deck, not data you run on.</td></tr>
         <tr><td>Full-time CFO</td><td>Ownership</td><td>Months to hire and a high fixed cost before you need it.</td></tr>
-        <tr class="us"><td>Chief Algo</td><td>Decision-ready data for every chief, the finance function behind it, and bank-grade experience</td><td>A senior executive who does the work and is measured on agreed outcomes.</td></tr>
+        <tr class="us"><td>Chief Algo</td><td>The full path, from clean books and cash plans to capital raises and exit readiness, led with your team by a bank-grade executive</td><td>A senior executive who does the work and is measured on agreed outcomes.</td></tr>
       </tbody>
     </table>
   </div>
