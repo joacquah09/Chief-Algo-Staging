@@ -1,11 +1,12 @@
 # Chief Algo website (staging)
 
-Static single-page site for Chief Algo, a fractional CFO firm for venture- and PE-backed growth companies.
+Staging copy of the Chief Algo site: https://joacquah09.github.io/Chief-Algo-Staging/
+Production (chiefalgo.com) lives in the Chief-Algo-Production repo. The old Vercel site is archived in Chief-Algo-Old.
 
-- `index.html` is self-contained (inline CSS, Google Fonts only). Open it in a browser to preview.
-- Deploy: enable GitHub Pages (Settings > Pages > Deploy from branch `main`, root) or connect to Netlify/Vercel.
+- `index.html` is self-contained (inline CSS, Google Fonts only).
+- Staging is hidden from search engines by the `robots noindex` meta tag in `index.html`.
 
-## To finish before going live
-- Replace the `mailto:hello@example.com` contact with the real email and booking link.
-- Add logo, domain, and a client story or testimonial.
-- Confirm all stats and bio lines.
+## Promote staging to production
+1. Copy `index.html`, `brand/` and `img/` into Chief-Algo-Production.
+2. In the production copy of `index.html`, delete the `<meta name="robots" ...>` line.
+3. Keep production's `CNAME` (chiefalgo.com) and `README.md`. Commit and push `main`.
