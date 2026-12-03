@@ -246,6 +246,10 @@
   .bgstats .stat span{color:var(--muted)}
   .hero{padding-bottom:96px}
   @media (max-width:960px){.hero{padding-bottom:72px}}
+  .bio-head{display:flex;align-items:center;gap:24px;margin-bottom:20px}
+  .bio-head h2{margin-bottom:0}
+  .headshot{width:150px;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px;border:3px solid #fff;box-shadow:0 0 0 2px #00CECE}
+  @media (max-width:600px){.headshot{width:110px}.bio-head{gap:16px}}
 </style>
 </head>
 <body>
@@ -358,8 +362,11 @@
 <section id="background">
   <div class="wrap bio">
     <div>
-      <p class="eyebrow">Background</p>
-      <h2>Jonas Acquah</h2>
+      <div class="bio-head">
+        <img class="headshot" src="img/jonas-acquah.jpg" width="360" height="450" alt="Jonas Acquah, founder of Chief Algo" loading="lazy">
+        <div><p class="eyebrow">Background</p>
+        <h2>Jonas Acquah</h2></div>
+      </div>
       <p>For two decades Jonas has built the numbers executives decide with. At JPMorgan he ran CFO and controller roles for businesses with $15B to $35B balance sheets and co-led a $3.5B divestiture. At Chubb he built the reporting that made $1.5B of technology spend visible to the leaders who owned it. At Silicon Valley Bank he led business management for a business supporting about $350B in client funds, close to how growing companies raise and spend cash.</p>
       <p>He began his career at KPMG in Accra, and today works as a fractional CFO for growth companies in Ghana and the US. Chief Algo brings this to companies that need it long before they can hire it full-time.</p>
       <div class="creds"><span>FCCA</span><span>MBA, Finance</span><span>MCSI</span><span>Former KPMG audit</span><span>CFO Leadership Council advisory board</span></div>
