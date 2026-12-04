@@ -6,7 +6,10 @@ Production (chiefalgo.com) lives in the Chief-Algo-Production repo. The old Verc
 - `index.html` is self-contained (inline CSS, Google Fonts only).
 - Staging is hidden from search engines by the `robots noindex` meta tag in `index.html`.
 
+## Pages
+- `index.html` (home), `services/`, `africa/`, `about/`, `faq/`, each a self-contained HTML page with the same header, footer and booking call to action.
+
 ## Promote staging to production
-1. Copy `index.html`, `brand/` and `img/` into Chief-Algo-Production.
-2. In the production copy of `index.html`, delete the `<meta name="robots" ...>` line.
-3. Keep production's `CNAME` (chiefalgo.com), `README.md` and the Google Analytics tag (G-VME02NCL6B) in `<head>`. Commit and push `main`.
+1. Copy every page (`index.html`, `services/`, `africa/`, `about/`, `faq/`) plus `brand/` and `img/` into Chief-Algo-Production.
+2. In each production page, delete the `<meta name="robots" ...>` line and add the Google Analytics tag (G-VME02NCL6B) just before `</head>`.
+3. Keep production's `CNAME` (chiefalgo.com) and `README.md`. Commit and push `main`.
