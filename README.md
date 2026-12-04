@@ -9,4 +9,4 @@ Production (chiefalgo.com) lives in the Chief-Algo-Production repo. The old Verc
 ## Promote staging to production
 1. Copy `index.html`, `brand/` and `img/` into Chief-Algo-Production.
 2. In the production copy of `index.html`, delete the `<meta name="robots" ...>` line.
-3. Keep production's `CNAME` (chiefalgo.com), `README.md` and the Google tag (GTM-TPTJVSBR) in `<head>`. Commit and push `main`.
+3. Keep production's `CNAME` (chiefalgo.com), `README.md` and the Google Analytics tag (G-VME02NCL6B) in `<head>`. Commit and push `main`.
