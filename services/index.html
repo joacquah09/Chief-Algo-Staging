@@ -266,6 +266,33 @@
   @media (max-width:600px){.founder{flex-direction:column;align-items:flex-start}}
   @media (max-width:960px){.navlinks{gap:16px}.navlinks a:not(.btn){display:inline;font-size:14px}}
   @media (max-width:600px){nav{flex-wrap:wrap;height:auto;padding:10px 0;row-gap:8px}.navlinks{width:100%;justify-content:space-between;gap:8px}.navlinks .btn{padding:8px 14px;font-size:13px}}
+  /* --- premium refresh --- */
+  h1 em,h2 em,.hero h1 em,.dark h2 em,.final h2 em{font-style:normal;font-weight:inherit;color:inherit}
+  .layer-line{font-style:normal;font-family:Lato,Arial,sans-serif;font-size:15px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+  .split-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:end;margin-bottom:8px}
+  .split-head h2{margin-bottom:0}
+  .split-head .lead{margin:0;font-size:18px}
+  @media (max-width:960px){.split-head{grid-template-columns:1fr;gap:18px}}
+  .hero{position:relative;background:#2b2b2b url("https://images.unsplash.com/photo-1599393921693-857c47cf53c8?auto=format&fit=crop&w=2000&q=70") center 60%/cover no-repeat}
+  .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(43,43,43,.97) 0%,rgba(43,43,43,.9) 45%,rgba(43,43,43,.55) 100%)}
+  .hero .wrap{position:relative}
+  .audiences{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+  .aud{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .aud img{width:100%;height:220px;object-fit:cover;display:block}
+  .aud div{padding:28px 28px 30px;display:flex;flex-direction:column;flex:1}
+  .aud h3{font-size:26px;margin:6px 0 10px}
+  .aud p{color:var(--muted);margin:0 0 18px}
+  .aud .more-link{margin-top:auto}
+  @media (max-width:860px){.audiences{grid-template-columns:1fr}}
+  .sectors{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+  .sectors b{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#383838}
+  .sectors span{font-size:16px;color:#383838}
+  .photo-band{height:340px;background:#383838 center/cover no-repeat;border-radius:var(--radius);margin:40px 0 0}
+  .inv-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+  .inv-grid .card{padding:26px}
+  .inv-grid h3{font-size:21px;margin:8px 0 8px}
+  .inv-grid p{font-size:15.5px;color:var(--muted);margin:0}
+  @media (max-width:960px){.inv-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -290,9 +317,9 @@
 
 <section id="chiefs" class="page-intro">
   <div class="wrap">
-    <p class="eyebrow">What you get as founder &amp; CEO</p>
-    <h2>From the foundation you need today <em>to the company you're building</em>.</h2>
-    <p class="lead">&ldquo;Algo&rdquo; is simply the data and insight a chief uses to run the business. At your stage, the chief is you. We start with the basics every company needs, then build toward where you want to go, doing the work with your team rather than handing you reports.</p>
+    <div class="split-head"><div><p class="eyebrow">What you get as founder &amp; CEO</p>
+    <h2>From the foundation you need today <em>to the company you're building</em>.</h2></div>
+    <p class="lead">&ldquo;Algo&rdquo; is simply the data and insight a chief uses to run the business. At your stage, the chief is you. We start with the basics every company needs, then build toward where you want to go, doing the work with your team rather than handing you reports.</p></div>
     <div class="path">
       <div class="stage"><span class="stage-n">1</span><span class="tag">Foundation</span><h3>Get the basics right</h3><p class="qline">&ldquo;The books are behind and I'm flying blind.&rdquo;</p><p class="small-h">What we do with your team</p><ul class="f-list"><li>Lead your team to clean books and a monthly close in 10 business days</li><li>Put in payment approvals and the core controls</li><li>Daily cash across every account and currency, plus a one-page scorecard</li><li>Tax and regulatory filings on time, with your advisors</li><li>A monthly business review where your leaders own their numbers</li></ul><p class="decide"><b>You're ready to:</b> make decisions on numbers you trust.</p></div>
       <div class="stage"><span class="stage-n">2</span><span class="tag">Plan ahead</span><h3>See what's coming</h3><p class="qline">&ldquo;I never know how much cash we'll have next month.&rdquo;</p><p class="small-h">What we do with your team</p><ul class="f-list"><li>A rolling forecast built from your sales pipeline, plus a 13-week cash plan</li><li>A budget with best, base and worst cases</li><li>Prioritized tracking and mitigation of key business and regulatory risks, refreshed regularly</li><li>Pricing and margin by product and customer</li><li>Working capital: collect faster, pay smarter, free up cash</li></ul><p class="decide"><b>You're ready to:</b> grow without running out of cash, or into a risk you didn't see coming.</p></div>
@@ -303,11 +330,27 @@
   </div>
 </section>
 
+<section id="investors" style="background:#F4F4F4">
+  <div class="wrap">
+    <div class="split-head"><div><p class="eyebrow">For investors &amp; funds</p>
+    <h2>Finance support for the companies you back.</h2></div>
+    <p class="lead">VCs, DFIs, impact funds and angels investing in Africa need portfolio companies that report on time and manage cash well. We give your portfolio a senior finance lead, without each company hiring a CFO first.</p></div>
+    <div class="inv-grid">
+      <div class="card"><span class="tag">Before you invest</span><h3>Know what you're buying</h3><p>Support on financial due diligence: a clear view of a target's books, controls and cash.</p></div>
+      <div class="card"><span class="tag">The first 100 days</span><h3>Finance in place, fast</h3><p>Close, controls, cash reporting and a KPI pack set up soon after the deal.</p></div>
+      <div class="card"><span class="tag">Portfolio reporting</span><h3>One standard across companies</h3><p>Consistent monthly reporting and KPIs, ready for your investment committee, LPs and lenders.</p></div>
+      <div class="card"><span class="tag">Interim &amp; fractional CFO</span><h3>Cover when it matters</h3><p>A senior finance lead for a portfolio company between CFOs, or before it's ready to hire one.</p></div>
+      <div class="card"><span class="tag">Lender &amp; DFI requirements</span><h3>Reporting that passes the test</h3><p>Covenant tracking, impact and ESG reporting, and audit readiness.</p></div>
+      <div class="card"><span class="tag">Cross-border structure</span><h3>Built for multi-country growth</h3><p>FX, banking and entity structure for companies operating across African markets.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="service" class="dark">
   <div class="wrap">
-    <p class="eyebrow" style="color:#00CECE">How it works</p>
-    <h2>Delivered as a service, <em>alongside your team</em>.</h2>
-    <p class="lead">Good data needs good books underneath. Chief Algo leads and works with your accounting team on the close, reporting and controls, so the numbers your chiefs see are complete, current and right. You get senior finance leadership without a full-time CFO.</p>
+    <div class="split-head"><div><p class="eyebrow" style="color:#00CECE">How it works</p>
+    <h2>Delivered as a service, <em>alongside your team</em>.</h2></div>
+    <p class="lead">Good data needs good books underneath. Chief Algo leads and works with your accounting team on the close, reporting and controls, so the numbers your chiefs see are complete, current and right. You get senior finance leadership without a full-time CFO.</p></div>
     <p class="layer-line">Each layer earns the next.</p>
     <div class="grid-3">
       <div class="eng"><span class="meta">The books</span><h3>Accurate, on time</h3><p>Controls, reconciliations and a clean, on-time close, the foundation everything else rests on.</p></div>

@@ -273,6 +273,33 @@
   .how-partners{margin-top:32px}
   .how-partners .card{padding:24px}
   @media (max-width:960px){.partners{grid-template-columns:1fr}}
+  /* --- premium refresh --- */
+  h1 em,h2 em,.hero h1 em,.dark h2 em,.final h2 em{font-style:normal;font-weight:inherit;color:inherit}
+  .layer-line{font-style:normal;font-family:Lato,Arial,sans-serif;font-size:15px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+  .split-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:end;margin-bottom:8px}
+  .split-head h2{margin-bottom:0}
+  .split-head .lead{margin:0;font-size:18px}
+  @media (max-width:960px){.split-head{grid-template-columns:1fr;gap:18px}}
+  .hero{position:relative;background:#2b2b2b url("https://images.unsplash.com/photo-1599393921693-857c47cf53c8?auto=format&fit=crop&w=2000&q=70") center 60%/cover no-repeat}
+  .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(43,43,43,.97) 0%,rgba(43,43,43,.9) 45%,rgba(43,43,43,.55) 100%)}
+  .hero .wrap{position:relative}
+  .audiences{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+  .aud{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .aud img{width:100%;height:220px;object-fit:cover;display:block}
+  .aud div{padding:28px 28px 30px;display:flex;flex-direction:column;flex:1}
+  .aud h3{font-size:26px;margin:6px 0 10px}
+  .aud p{color:var(--muted);margin:0 0 18px}
+  .aud .more-link{margin-top:auto}
+  @media (max-width:860px){.audiences{grid-template-columns:1fr}}
+  .sectors{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+  .sectors b{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#383838}
+  .sectors span{font-size:16px;color:#383838}
+  .photo-band{height:340px;background:#383838 center/cover no-repeat;border-radius:var(--radius);margin:40px 0 0}
+  .inv-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+  .inv-grid .card{padding:26px}
+  .inv-grid h3{font-size:21px;margin:8px 0 8px}
+  .inv-grid p{font-size:15.5px;color:var(--muted);margin:0}
+  @media (max-width:960px){.inv-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -297,9 +324,9 @@
 
 <section id="partners" class="page-intro">
   <div class="wrap">
-    <p class="eyebrow">Resource partners</p>
-    <h2>Support beyond one person, <em>one point of accountability</em>.</h2>
-    <p class="lead">Jonas leads the work himself and stays hands-on. When a project needs extra capacity or specialist skills, he brings in trusted partners he has worked with, and he remains accountable for the result.</p>
+    <div class="split-head"><div><p class="eyebrow">Resource partners</p>
+    <h2>Support beyond one person, <em>one point of accountability</em>.</h2></div>
+    <p class="lead">Jonas leads the work himself and stays hands-on. When a project needs extra capacity or specialist skills, he brings in trusted partners he has worked with, and he remains accountable for the result.</p></div>
     <div class="grid-3 how-partners">
       <div class="card"><span class="tag">You deal with Jonas</span><p>One point of contact. He scopes what's needed, briefs the partner and reviews the work before it reaches you.</p></div>
       <div class="card"><span class="tag">Vetted specialists</span><p>Partners are chosen for depth in their field and experience with companies like yours, in Africa and the US.</p></div>

@@ -266,6 +266,33 @@
   @media (max-width:600px){.founder{flex-direction:column;align-items:flex-start}}
   @media (max-width:960px){.navlinks{gap:16px}.navlinks a:not(.btn){display:inline;font-size:14px}}
   @media (max-width:600px){nav{flex-wrap:wrap;height:auto;padding:10px 0;row-gap:8px}.navlinks{width:100%;justify-content:space-between;gap:8px}.navlinks .btn{padding:8px 14px;font-size:13px}}
+  /* --- premium refresh --- */
+  h1 em,h2 em,.hero h1 em,.dark h2 em,.final h2 em{font-style:normal;font-weight:inherit;color:inherit}
+  .layer-line{font-style:normal;font-family:Lato,Arial,sans-serif;font-size:15px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+  .split-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:end;margin-bottom:8px}
+  .split-head h2{margin-bottom:0}
+  .split-head .lead{margin:0;font-size:18px}
+  @media (max-width:960px){.split-head{grid-template-columns:1fr;gap:18px}}
+  .hero{position:relative;background:#2b2b2b url("https://images.unsplash.com/photo-1599393921693-857c47cf53c8?auto=format&fit=crop&w=2000&q=70") center 60%/cover no-repeat}
+  .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(43,43,43,.97) 0%,rgba(43,43,43,.9) 45%,rgba(43,43,43,.55) 100%)}
+  .hero .wrap{position:relative}
+  .audiences{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+  .aud{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+  .aud img{width:100%;height:220px;object-fit:cover;display:block}
+  .aud div{padding:28px 28px 30px;display:flex;flex-direction:column;flex:1}
+  .aud h3{font-size:26px;margin:6px 0 10px}
+  .aud p{color:var(--muted);margin:0 0 18px}
+  .aud .more-link{margin-top:auto}
+  @media (max-width:860px){.audiences{grid-template-columns:1fr}}
+  .sectors{display:flex;flex-wrap:wrap;align-items:center;gap:10px 28px;margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+  .sectors b{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#383838}
+  .sectors span{font-size:16px;color:#383838}
+  .photo-band{height:340px;background:#383838 center/cover no-repeat;border-radius:var(--radius);margin:40px 0 0}
+  .inv-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+  .inv-grid .card{padding:26px}
+  .inv-grid h3{font-size:21px;margin:8px 0 8px}
+  .inv-grid p{font-size:15.5px;color:var(--muted);margin:0}
+  @media (max-width:960px){.inv-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -290,15 +317,17 @@
 
 <section id="africa" class="page-intro">
   <div class="wrap">
-    <p class="eyebrow">Built for Africa</p>
-    <h2>Global, bank-grade finance for companies <em>building in Africa</em>.</h2>
-    <p class="lead">Whether you run the business from the US or on the ground, building in Africa brings finance problems most CFOs have never had to solve. We've worked on both sides: our founder started his career in Accra and spent two decades in US and global banking.</p>
+    <div class="split-head"><div><p class="eyebrow">Built for Africa</p>
+    <h2>Global, bank-grade finance for companies <em>building in Africa</em>.</h2></div>
+    <p class="lead">Whether you run the business from the US or on the ground, building in Africa brings finance problems most CFOs have never had to solve. We've worked on both sides: our founder started his career in Accra and spent two decades in US and global banking.</p></div>
+    <div class="photo-band" style="background-image:url('https://images.unsplash.com/photo-1599393921693-857c47cf53c8?auto=format&fit=crop&w=2000&q=70')" role="img" aria-label="Accra skyline"></div>
     <div class="chiefs two">
       <div class="chief"><span class="tag">Currency &amp; FX</span><p class="qline">&ldquo;Our revenue is in cedis and naira. Our costs and investors are in dollars.&rdquo;</p><p class="small-h">Your data</p><ul><li>Cash by currency, every day</li><li>FX exposure and its effect on margin</li></ul><p class="decide"><b>So you can:</b> Price, hold cash and pay suppliers to protect your margin.</p></div>
       <div class="chief"><span class="tag">Cross-border banking</span><p class="qline">&ldquo;Moving money in and out takes weeks and costs too much.&rdquo;</p><p class="small-h">Your data</p><ul><li>Banking structure across countries</li><li>Cash movement and repatriation plan</li></ul><p class="decide"><b>So you can:</b> Get cash where it's needed, at lower cost and risk.</p></div>
       <div class="chief"><span class="tag">Multi-country entities</span><p class="qline">&ldquo;We have entities in three countries and no single view.&rdquo;</p><p class="small-h">Your data</p><ul><li>Consolidated reporting across entities</li><li>Intercompany balances and transfers</li></ul><p class="decide"><b>So you can:</b> See the whole business and each country, side by side.</p></div>
       <div class="chief"><span class="tag">DFIs, impact investors &amp; lenders</span><p class="qline">&ldquo;The DFI wants reporting we've never produced.&rdquo;</p><p class="small-h">Your data</p><ul><li>Investor- and lender-ready financials</li><li>Covenant and impact reporting</li></ul><p class="decide"><b>So you can:</b> Raise capital from development finance, impact funds and banks.</p></div>
     </div>
+    <div class="sectors"><b>Sectors we serve</b><span>Fintech</span><span>Agritech &amp; food</span><span>Logistics &amp; trade</span><span>Energy &amp; climate</span><span>Health</span><span>Consumer &amp; retail</span></div>
     <p class="cadence-note" style="margin-top:22px">Based in the US? You're welcome too. Everything here works the same for US growth companies.</p>
   </div>
 </section>
