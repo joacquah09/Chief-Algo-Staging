@@ -21,10 +21,10 @@
       after: '“Data governance and controls that stand up to a buyer, bank or regulator”' },
     { n: 7, page: 'Services', path: 'services/', type: 'New', where: 'How it works, above the tiers',
       before: 'Not on the site.',
-      after: '“Jonas and Veda work together on every layer, from the data and controls to the decisions you make with them.”' },
+      after: '“A CFO leads the work with your team. Veda, our Chief Data Officer, sets one standard for data, risk and controls behind every engagement. They work together, from the data to the decisions.”' },
     { n: 8, page: 'FAQ', path: 'faq/', type: 'Changed', where: '“Who actually does the work?”',
       before: '“I lead the work myself and stay hands-on. When a project needs extra capacity or specialist skills, like tax or systems, I bring in trusted partners, and I remain accountable for the result.”',
-      after: '“We do. Jonas Acquah and Veda Bawo do the work with your team and stay hands-on. When a project needs specialist skills, like tax or systems, we bring in trusted partners, and we stay accountable for the result.”' }
+      after: '“A senior CFO leads the work and stays hands-on with your team. Today that’s our founder, Jonas Acquah. Veda Bawo, our Chief Data Officer, works alongside to hold every client’s numbers to the same standard. When a project needs specialist skills, like tax or systems, we bring in trusted partners, and we stay accountable for the result.”' }
   ];
   var root = new URL('../', document.currentScript.src).href;
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
