@@ -36,7 +36,7 @@
       after: 'The referral line from Home, word for word.' },
     { n: 12, set: 'founders', page: 'FAQ', path: 'faq/', type: 'New', where: '“How much of my CFO’s time will I get?”',
       before: 'Not on the site.',
-      after: '“A standard monthly engagement is typically 15 to 20 hours a week. To protect that time, each CFO usually takes on no more than two or three clients at that level.”' },
+      after: '“A standard monthly engagement is typically 15 to 20 hours a week. To protect that time, each CFO usually takes on no more than two or three clients at that level. We agree your hours and fee together after a short scoping call.”' },
     { n: 13, set: 'founders', page: 'Every page', path: '', type: 'New', where: 'Menu and footer',
       before: 'Investors could only reach their section from the card on Home.',
       after: '“Investors” in the menu and “For investors & funds” in the footer, both linking to the investor section on Services. On phones, only the footer link shows, to keep the menu readable.' }
