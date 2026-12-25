@@ -3,7 +3,7 @@
   var CHANGES = [
     { n: 1, page: 'Home', path: '', type: 'Changed', where: 'Leadership section',
       before: '“Led by: Jonas Acquah”, with your photo and short bio only.',
-      after: 'Now “Who leads the work: The decisions, and the data behind them.” You and Veda side by side. Your bio wording is the same; your title is added.' },
+      after: 'Now “Who leads the work: One team, from the data to the decisions.” You and Veda side by side. Your bio wording is the same; your title is added.' },
     { n: 2, page: 'About', path: 'about/', type: 'Changed', where: 'Top of your profile',
       before: 'Label read “Background”, with no title under your name.',
       after: 'Label reads “Who leads the work”, with “Founder & Fractional CFO” under your name. The browser tab title now names you both. The rest of your profile is the same.' },
@@ -21,10 +21,10 @@
       after: '“Data governance and controls that stand up to a buyer, bank or regulator”' },
     { n: 7, page: 'Services', path: 'services/', type: 'New', where: 'How it works, above the tiers',
       before: 'Not on the site.',
-      after: '“Jonas leads the decisions. Veda leads the data, risk and controls every layer rests on.”' },
+      after: '“Jonas and Veda work together on every layer, from the data and controls to the decisions you make with them.”' },
     { n: 8, page: 'FAQ', path: 'faq/', type: 'Changed', where: '“Who actually does the work?”',
       before: '“I lead the work myself and stay hands-on. When a project needs…”',
-      after: '“I lead the work myself and stay hands-on, and Veda Bawo, our Chief Data Officer, leads data, risk and controls. When a project needs…”' }
+      after: '“I lead the work myself and stay hands-on, together with Veda Bawo, our Chief Data Officer. When a project needs…”' }
   ];
   var root = new URL('../', document.currentScript.src).href;
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
