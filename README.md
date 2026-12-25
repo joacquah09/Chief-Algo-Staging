@@ -12,5 +12,5 @@ Production (chiefalgo.com) lives in the Chief-Algo-Production repo. The old Verc
 ## Promote staging to production
 1. Copy every page (`index.html`, `services/`, `africa/`, `about/`, `faq/`, and `partners/` once it is ready, along with its nav link) plus `brand/` and `img/` into Chief-Algo-Production.
 2. In each production page, delete the `<meta name="robots" ...>` line and add the Google Analytics tag (G-VME02NCL6B) just before `</head>`.
-3. Leave out the review markers: skip the `review/` folder, and in each page delete the `review/review.js` script line and the `data-review="..."` attributes.
+3. Leave out the review markers: skip the `review/` folder, and in each page delete the `review/review.js` script line and the `data-review="..."` and `data-review-link` attributes.
 4. Keep production's `CNAME` (chiefalgo.com) and `README.md`. Commit and push `main`.
