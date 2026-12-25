@@ -309,6 +309,11 @@
   .signup button{border:0;cursor:pointer;font-family:inherit}
   .signup .fine{margin-top:12px;font-size:13px;color:var(--muted)}
   @media (max-width:960px){.leadmag{grid-template-columns:1fr;padding:28px}}
+  .role{color:var(--muted);font-weight:700;font-size:15px;margin:4px 0 0}
+  .leaders{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:36px}
+  .leaders .founder{margin-top:0;align-items:flex-start}.leaders .headshot{flex:none}
+  .leaders h3{margin-bottom:2px}.leaders .role{margin:0 0 10px}
+  @media (max-width:960px){.leaders{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
 {
@@ -496,12 +501,24 @@
   </div>
 </section>
 
-<section id="founder">
-  <div class="wrap founder">
-    <img class="headshot" src="img/jonas-acquah.jpg" width="360" height="450" alt="Jonas Acquah, founder of Chief Algo" loading="lazy">
-    <div><p class="eyebrow">Led by</p><h2 style="margin-bottom:10px">Jonas Acquah</h2>
-    <p>For two decades Jonas has built the numbers executives decide with, at JPMorgan, Chubb, Silicon Valley Bank and KPMG. Today he works as a fractional CFO for growth companies in Africa and the US.</p>
-    <a class="more-link" href="about/">Read his background &rarr;</a></div>
+<section data-review="1" id="founder">
+  <div class="wrap">
+    <p class="eyebrow">Who leads the work</p>
+    <h2>The decisions, and the data behind them.</h2>
+    <div class="leaders">
+      <div class="founder">
+        <img class="headshot" src="img/jonas-acquah.jpg" width="360" height="450" alt="Jonas Acquah, founder of Chief Algo" loading="lazy">
+        <div><h3>Jonas Acquah</h3><p class="role">Founder &amp; Fractional CFO</p>
+        <p>For two decades Jonas has built the numbers executives decide with, at JPMorgan, Chubb, Silicon Valley Bank and KPMG. Today he works as a fractional CFO for growth companies in Africa and the US.</p>
+        <a class="more-link" href="about/">Read his background &rarr;</a></div>
+      </div>
+      <div class="founder">
+        <img class="headshot" src="img/veda-bawo.jpg" width="360" height="450" alt="Veda Bawo, Chief Data Officer at Chief Algo" loading="lazy">
+        <div><h3>Veda Bawo</h3><p class="role">Chief Data Officer</p>
+        <p>For 30 years Veda has made sure the numbers hold up, at JPMorgan, Fifth Third, Raymond James and Silicon Valley Bank. She leads the data and controls behind every report, so your bank, board and auditor see numbers they can trust.</p>
+        <a class="more-link" href="about/#veda">Read her background &rarr;</a></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -578,5 +595,6 @@
   });
 })();
 </script>
+<script src="review/review.js"></script><!-- staging only: remove when promoting to production -->
 </body>
 </html>
