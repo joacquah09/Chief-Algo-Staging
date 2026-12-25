@@ -23,8 +23,8 @@
       before: 'Not on the site.',
       after: '“Jonas and Veda work together on every layer, from the data and controls to the decisions you make with them.”' },
     { n: 8, page: 'FAQ', path: 'faq/', type: 'Changed', where: '“Who actually does the work?”',
-      before: '“I lead the work myself and stay hands-on. When a project needs…”',
-      after: '“I lead the work myself and stay hands-on, together with Veda Bawo, our Chief Data Officer. When a project needs…”' }
+      before: '“I lead the work myself and stay hands-on. When a project needs extra capacity or specialist skills, like tax or systems, I bring in trusted partners, and I remain accountable for the result.”',
+      after: '“We do. Jonas Acquah and Veda Bawo do the work with your team and stay hands-on. When a project needs specialist skills, like tax or systems, we bring in trusted partners, and we stay accountable for the result.”' }
   ];
   var root = new URL('../', document.currentScript.src).href;
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
